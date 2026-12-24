@@ -66,6 +66,7 @@ nav = [
   ]},
   {"Guides" = [
     "07-how-tos/01-firewall.md",
+    "07-how-tos/02-terraform.md",
   ]}
 ]
 
