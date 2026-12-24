@@ -5,7 +5,7 @@ Cette page vise a détailler comment utiliser le provider Terraform sur la conso
 ## Le provider
 
 Le provider officiel pour Superphenix est mis à disposition sur la Registry officielle de Terraform :  
-https://registry.terraform.io/providers/Agora-Calyce/spx/latest/docs
+[https://registry.terraform.io/providers/Agora-Calyce/spx/latest/docs](https://registry.terraform.io/providers/Agora-Calyce/spx/latest/docs)
 
 Cette documenation décrit l'ensemble des usages possibles.
 
